@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Divya Sree Vemula</h1>
-<h3 align="center">Software Engineer • Graduate Research Assistant</h3>
+<h3 align="center">AI Native Software Engineer</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Backend-orange?style=for-the-badge"/>
@@ -10,7 +10,7 @@
 ---
 
 ## 🧠 Who I Am
-🚀 Software engineer focused on **AI/ML, Backend, Full Stack, HPC and Research**  
+🚀 AI Software engineer focused on **AI/ML, Backend, Full Stack, HPC and Research**  
 ⚙️ I build **systems that scale**, not demos  
 📊 Obsessed with **performance, latency, reliability, and metrics**  
 🎓 M.S. Computer Science — **Texas Tech University (Dec 2025)** 
